@@ -34,6 +34,18 @@ The human pool consists of four 6s, four 5s, four 4s, four 3s, four 2s, and four
 
 At the end of choosing, discard all numbers from your pool that are remaining after all slots have been applied
 
+#### Example Assignment
+
+| Attribute | Slot 1 | Slot 2 | Slot 3 | Total |
+|-|-|-|-|-|
+| SIZ |  |  |  |  |  |
+| CON |  |  |  |  |  |
+| DEX |  |  |  |  |  |
+| STR |  |  |  |  |  |
+| CHA |  |  |  |  |  |
+| INT |  |  |  |  |  |
+| WIS |  |  |  |  |  |
+
 # Expansion
 
 You can grow your character using expansion points. You might start with 10 - 20 XP or more, depending on your GM.
