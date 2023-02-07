@@ -38,13 +38,13 @@ At the end of choosing, discard all numbers from your pool that are remaining af
 
 | Attribute | Slot 1 | Slot 2 | Slot 3 | Total |
 |-|-|-|-|-|
-| SIZ |  |  |  |  |  |
-| CON |  |  |  |  |  |
-| DEX |  |  |  |  |  |
-| STR |  |  |  |  |  |
-| CHA |  |  |  |  |  |
-| INT |  |  |  |  |  |
-| WIS |  |  |  |  |  |
+| SIZ | (6) | 4 | - | 10 |
+| CON | 6 | 4 | 4 | 14 |
+| DEX | 6 | 3 | 3 | 12 |
+| STR | 6 | 6 | 4 | 16 |
+| CHA | 2 | 3 | 3 | 8 |
+| INT | 5 | 5 | 2 | 12 |
+| WIS | 5 | 5 | 2 | 12 |
 
 # Expansion
 
