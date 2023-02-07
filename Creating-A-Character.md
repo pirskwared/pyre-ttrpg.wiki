@@ -49,3 +49,5 @@ At the end of choosing, discard all numbers from your pool that are remaining af
 # Expansion
 
 You can grow your character using expansion points. You might start with 10 - 20 XP or more, depending on your GM.
+
+During character creation, you can also spend XP as though it were gp.
