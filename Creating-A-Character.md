@@ -1,0 +1,39 @@
+To begin:
+
+# Species
+
+#### Is your character living or non-living?
+
+- Living Creatures
+  - Living Species
+- Undead
+  - Choose a past life species
+  - Choose an undead construct
+- Constructs
+  - Choose or create your construct species template
+
+# Attributes
+
+To choose attributes, you generate a pool of numbers, and then assign numbers from the pool to your Attribute's slots
+
+A human has the following Attributes:
+
+- Strength (STR)
+- Dexterity (DEX)
+- Constitution (CON) (living creatures only)
+- Intellect/Intuition (INT)
+- Wisdom (WIS)
+- Charm (CHA)
+- Size (SIZ)
+
+A human's attributes all start at zero, except for Size, which starts at 6
+
+For a human, each attribute has three slots, except for Size which starts at base 6 and has 1 slot
+
+The human pool consists of four 6s, four 5s, four 4s, four 3s, four 2s, and four 1s
+
+At the end of choosing, discard all numbers from your pool that are remaining after all slots have been applied
+
+# Expansion
+
+You can grow your character using expansion points. You might start with 10 - 20 XP or more, depending on your GM.
