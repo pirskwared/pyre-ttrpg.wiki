@@ -1,5 +1,3 @@
-
-
 ## Weapon Dice
 
 Each weapon by default starts at Size 1 and has a d1 bludgeoning damage.
@@ -32,9 +30,19 @@ For example, a dagger might have:
 |-|
 | d10 | 6 | 9 |
 | piercing | 0 | 1 |
+| slashing | 0 | 1 |
 | total | 6 | 10 |
+
+for d10 PS
 
 Whereas a greataxe might have:
 
 | die | size | lethality |
 |-|-|-|
+| d8 | 5 | 9 |
+| bludgeoning | 0 | 0 |
+| d8 | 5 | 9 |
+| slashing | 0 | 1 |
+| total | 10 | 20 |
+
+for d8 B d8 S
