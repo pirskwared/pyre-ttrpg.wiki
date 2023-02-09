@@ -22,8 +22,8 @@ A human has the following Attributes:
 - Dexterity (DEX)
 - Constitution (CON) (living creatures only)
 - Intellect/Intuition (INT)
-- Wisdom (WIS)
-- Charm (CHA)
+- Wisdom/Willpower (WIS)
+- Charm (CHA) (living creatures only)
 - Size (SIZ)
 
 A human's attributes all start at zero, except for Size, which starts at 6
@@ -45,6 +45,8 @@ At the end of choosing, discard all numbers from your pool that are remaining af
 | CHA | 2 | 3 | 3 | 8 |
 | INT | 5 | 5 | 2 | 12 |
 | WIS | 5 | 5 | 2 | 12 |
+
+Non-living creatures have no CON or CHA, and thus get one less of each number: their pools is three 6s, three 5s, three 4s, three 3s, three 2s, and three 1s
 
 # Expansion
 
