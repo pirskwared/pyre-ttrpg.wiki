@@ -71,7 +71,7 @@ For every 5 ft you fall, you may move an additional 5 ft laterally.
 
 If you fail, you may attempt to catch yourself on an object that you could reach by jumping. Make a climbing check against 10 + how many points you would need to have jumped to the object. If you succeed, you catch yourself, otherwise you fall.
 
-You take 1d6 force damage per 5 feet fallen.
+You take 1d6 force damage per 5 feet fallen. When you fall, you must make a d20 Jump roll vs the number of feet fallen or fall prone when you land.
 
 Feats:
 
