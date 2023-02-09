@@ -26,14 +26,14 @@ At the end of each round, check the duration on each temporary effect. Remove on
 
 Attacking consumes action points based on the weapon's size.
 
-| Weapon Size | Action Points |
-|-|-|
-| Equal to your Size value + 2 | 6 AP |
-| Equal to your Size value + 1 | 4 AP |
-| Equal to your Size value | 4 AP |
-| Less than your Size value | 3 AP |
-| Less than x3/4 your Size value | 2 AP |
-| Less than x1/2 your Size value | 1 AP |
+| Weapon Size | Action Points | Size 5 | Size 6 | Size 7 | Size 8 | Size 9 | Size 10 | Size 11 | Size 12 | Size 13 |
+|-|-|-|-|-|-|-|-|-|-|-|
+| Equal to your Size value + 2 | 6 AP | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+| Equal to your Size value + 1 | 4 AP | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| Equal to your Size value | 4 AP | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| Less than your Size value | 3 AP | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 or less | 12 |
+| Less than x3/4 your Size value | 2 AP | 3 | 4 or less | 4 or less | 10 | 11 | 12 | 13 | 9 or less | 10 or less |
+| Less than x1/2 your Size value | 1 AP | 2 or less | 3 or less | 3 or less | 4 or less | 4 or less | 5 or less | 5 or less | 6 or less | 6 or less |
 
 Additional attacks with the same weapon cost 1 AP per swing, and each one takes a -5 penalty for each attack made this turn.
 
