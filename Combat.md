@@ -30,7 +30,7 @@ Attacking consumes action points based on the weapon's size.
 |-|-|
 | Equal to your Size value + 2 | 6 AP |
 | Equal to your Size value + 1 | 4 AP |
-| Equal to your Siae value | 4 AP |
+| Equal to your Size value | 4 AP |
 | Less than your Size value | 3 AP |
 | Less than x3/4 your Size value | 2 AP |
 | Less than x1/2 your Size value | 1 AP |
