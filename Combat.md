@@ -50,7 +50,28 @@ Additional attacks with the same weapon cost 1 AP per swing, and each one takes 
 
 ## Step
 
-1 AP
+1 AP to move one square, without provoking attacks of opportunity.
+
+## Move
+
+2 AP to move your speed, 1 AP to run up to your speed in a straight, unobstructed line. Movement penalties apply.
+
+#### Jumping during movement
+
+During movement, you may spend 1 AP to jump. You gain +1 for each Run spent moving in the same direction as the jump before leaping.
+
+When you Jump, you roll d20 + STR + Acrobatics. The value of the roll is then spent as follows:
+
+| Movement | Cost |
+|-|-|
+| 1 ft lateral | 2 |
+| 1 ft vertical (up) | 4 |
+
+For every 5 ft you fall, you may move an additional 5 ft laterally.
+
+If you fail, you may attempt to catch yourself on an object that you could reach by jumping. Make a climbing check against 10 + how many points you would need to have jumped to the object. If you succeed, you catch yourself, otherwise you fall.
+
+You take 1d6 force damage per 5 feet fallen.
 
 Feats:
 
