@@ -89,22 +89,30 @@ Each creature has an energy stat, derived from their maximum Constitution value 
 
 An energy point represents a full night's sleep worth of energy.
 
-When you take lethal damage, you have the option of taking damage in the form of energy damage, or taking attribute damage to one of your physical attributes (your choice between STR, DEX, and CON, unless the GM says otherwise).
+When you take lethal damage, you have the option of taking damage in the form of energy damage if you are conscious. If you choose not to, or can't you take damage to one of your physical attributes (your choice between STR, DEX, and CON, unless the GM says otherwise).
 
 When creatures takes energy damage, they mark it on their sheet. Once you have taken as much energy damage as your energy stat, you are exhausted, and all further energy damage becomes physical attribute damage.
 
-When you take attribute damage, you take a -1 to your effective modifier and score until the damage is healed. Derived stats, like Speed and Energy, don't change.
+When you take attribute damage, you take a -1 to your effective modifier and value until the damage is healed. Derived stats, like Speed and Energy, don't change.
 
-When you take as much stat damage as you maximum in that stat, the following effects happen:
+Once your effective value drops to zero, the following happens:
 
 | Attribute | Effect |
 |-|-|
-| STR | Paralyzed |
-| DEX | Paralyzed |
-| CON | Death |
-| INT | Braindead |
-| WIS | Coma |
-| CHA | Insanity |
+| 0 Str | Paralyzed |
+| 0 Dex | Paralyzed |
+| 0 Con | Death |
+| 0 Int | Braindead |
+| 0 Wis | Coma |
+| 0 Cha | Insanity |
+
+Thus, generally assign as much damage to STR and DEX as possible before assigning to CON.
+
+In addition to Energy and Attributes, damage can be applied to stats like Speed.
+
+# Drain
+
+Drain is the same as damage, however it does not heal naturally. Drain can also be applied to stats like Energy or Speed.
 
 # Shock
 
