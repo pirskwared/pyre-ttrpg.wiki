@@ -85,17 +85,26 @@ Feats:
 
 # Damage
 
-Each creature has an energy stat, the equal to their Constitution value plus their Size value.
+Each creature has an energy stat, derived from their maximum Constitution value plus their maximum Size value.
 
 An energy point represents a full night's sleep worth of energy.
 
-When creatures take energy damage, their energy points reduce by the amount of damage they take.
+When you take lethal damage, you have the option of taking damage in the form of energy damage, or taking attribute damage to one of your physical attributes (your choice between STR, DEX, and CON, unless the GM says otherwise).
 
-When a creatures energy is at 0, it is exhausted and must roll to remain conscious.
-
-When you take lethal damage, you have the option of taking damage in the form of energy damage, or taking attribute damage to one of your physical attributes (your choice between STR, DEX, and CON, unless the GM says otherwise). If your energy is at 0, you cannot take energy damage, and must take attribute damage.
+When creatures takes energy damage, they mark it on their sheet. Once you have taken as much energy damage as your energy stat, you are exhausted, and all further energy damage becomes physical attribute damage.
 
 When you take attribute damage, you take a -1 to your effective modifier and score until the damage is healed. Derived stats, like Speed and Energy, don't change.
+
+When you take as much stat damage as you maximum in that stat, the following effects happen:
+
+| Attribute | Effect |
+|-|-|
+| STR | Paralyzed |
+| DEX | Paralyzed |
+| CON | Death |
+| INT | Braindead |
+| WIS | Coma |
+| CHA | Insanity |
 
 # Shock
 
