@@ -43,8 +43,8 @@ Additional attacks with the same weapon cost 1 AP per swing, and each one takes 
   - Use no defense, making their defense value equal to 10 - SIZ
   - Use active defense, spending 1 Initiative to roll d20 - SIZ + DEX
 - If the attack value equals or beats the defense value, the attack hits
-- If the attack has a precision value of one or greater, the attacker may reroll against the same attack value. If this hits, the attacker may add one die of any type that the weapon possesses to the damage rolled for it.
-- The defender takes force damage equal to the STR of the weapon, plus any damage dice rolled for the weapon.
+- If any of the attacking weapon's damage dice have a precision value, the attacker may reroll against the same defense value. If this hits, the attacker may add one additional die of that type, and may continue to try again to a maximum number of attempts equal to the precision value.
+- The defender takes force damage equal to the STR of the weapon, plus results of damage dice (and type) for the weapon.
 - The defender subtracts damage blocked by armor, and the armor takes that damage.
 - If the weapon had a strength penalty instead of a bonus, the weapon still does damage normally, but the wielder reduces the overall damage they take by the penalty amount, to a minimum of 1. Weapons, shields, or armor used to block that damage also reduces the amount of overall damage they take, to a minimum of 0.
 
@@ -78,9 +78,9 @@ Feats:
 - Aim: For 1 AP, you may roll perception against your range penalty: If you win, the penalty applies at half.
 - Power Attack: Add STR to attack rolls if the weapon uses your STR for damage.
 - Dodge: Add your Acrobatics to active defense rolls
-- Parry: Add your weapon skill to active defense rolls, if you have a weapon free to attack with. If you defend successfully, you take the force damage and the weapon takes the rest. If the weapon breaks, the attack now counts as a hit, and the attacker may reroll for precision damage against the same defense value. You take less overall damage equal to what the weapon took.
+- Parry: Add your weapon skill to active defense rolls, if you have a weapon free to attack with. If the attack fails by the same amount as you added for the Parry, you take the force damage from the attack, and the weapons deal damage to each other. If the weapon breaks, the attack now counts as a hit, and the attacker may reroll for precision damage against the same defense value. You take less overall damage equal to what your parrying weapon took.
 - Riposte: If you sucessfully use parry and take no damage, the creature that attacked you provokes an attack of opportunity from you, which you may use if you have Combat Reflexes.
-- Block: Add your shield skill to active defense rolls, if you have a shield free to block with. If you defend successfully, you take the force damage and the shield takes the rest. If the shield is destroyed, the attack now counts as a hit, and the attacker may reroll for precision damage against the same defense value. You take less overall damage equal to what the shield took.
+- Block: Add your shield skill to active defense rolls, if you have a shield free to block with. If the attack fails by the same amount as you added for the Block, you take the force damage from the attack, and the weapon deals damage to the shield. If the shield is destroyed, the attack now counts as a hit, and the attacker may reroll for precision damage against the same defense value. You take less overall damage equal to what the shield took.
 - Combat Reflexes: While opponents are within your reach, and you have a weapon free to attack with, opponents who move past you or perform non combat actions may provoke attacks of opportunity from you (GM discretion). You may spend initiative as though it were AP to make a single attack against them as they move by or are distracted. They may defend as normal.
 
 # Damage
