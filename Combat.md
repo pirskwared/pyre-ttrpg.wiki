@@ -27,6 +27,7 @@ At the end of each round, check the duration on each temporary effect. Remove on
 Attacking consumes action points based on the weapon's size.
 
 | Weapon Size | Action Points |
+|-|-|
 | Equal to your Size value + 2 | 6 AP |
 | Equal to your Size value + 1 | 4 AP |
 | Equal to your Siae value | 4 AP |
