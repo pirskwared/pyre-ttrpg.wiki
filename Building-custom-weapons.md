@@ -16,33 +16,31 @@ The cost for adding one die of any type is as follows:
 
 | die | size | lethality |
 |-|-|-|
-| d1 | 1 | +0 |
-| d2 | 2 | +1 |
-| d3 | 3 | +2 |
-| d4 | 4 | +3 |
-| d6 | 5 | +5 |
-| d8 | 6 | +7 |
-| d10 | 7 | +9 |
+| d1 | +1 | +0 |
+| d2 | +2 | +1 |
+| d3 | +3 | +2 |
+| d4 | +4 | +3 |
+| d6 | +5 | +5 |
+| d8 | +6 | +7 |
+| d10 | +7 | +9 |
 
-For example, a dagger might have:
+Piercing and Slashing dice have precision 1 against living targets
 
-| die | size | lethality |
-|-|-|-|
-| d10 | 3 | 9 |
-| piercing | 0 | 1 |
-| slashing | 0 | 1 |
-| total | 3 | 10 |
-
-for d10 PS
-
-Whereas a greataxe might have:
+For example, a d10 PS dagger would have:
 
 | die | size | lethality |
 |-|-|-|
-| d8 | 1 | 9 |
-| bludgeoning | 0 | 0 |
-| d8 | 6 | 9 |
-| slashing | 0 | 1 |
+| d10 | +7 | +9 |
+| piercing | +0 | +1 |
+| slashing | +0 | +1 |
+| total | 7 | 10 |
+
+Whereas a d8 B d8 S greataxe would have:
+
+| die | size | lethality |
+|-|-|-|
+| d8 | +1 | +9 |
+| bludgeoning | +0 | +0 |
+| d8 | +6 | +9 |
+| slashing | +0 | +1 |
 | total | 7 | 20 |
-
-for d8 B d8 S
