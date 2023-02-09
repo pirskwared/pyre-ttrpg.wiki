@@ -73,6 +73,8 @@ If you fail, you may attempt to catch yourself on an object that you could reach
 
 You take 1d6 force damage per 5 feet fallen. When you fall, you must make a d20 Jump roll vs the number of feet fallen or fall prone when you land.
 
+You gain advantage if you have a touchable wall to brace against throughout the jump, or if you are vaulting over a touchable object.
+
 Feats:
 
 - Aim: For 1 AP, you may roll perception against your range penalty: If you win, the penalty applies at half.
