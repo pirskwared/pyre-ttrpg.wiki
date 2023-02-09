@@ -27,7 +27,7 @@ The cost for adding one die of any type is as follows:
 For example, a dagger might have:
 
 | die | size | lethality |
-|-|
+|-|-|
 | d10 | 3 | 9 |
 | piercing | 0 | 1 |
 | slashing | 0 | 1 |
