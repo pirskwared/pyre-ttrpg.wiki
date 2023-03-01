@@ -1,20 +1,15 @@
-Welcome to the pyre-ttrpg wiki!
+# The Pyre Tabletop Role Playing Ruleset
 
-- Creating A Character
-- The Game World
-- Game Rules
-- Equipment Listing
-- Magic
-- Technology
+Pyre is a ruleset for playing tabletop role playing games in fantasy worlds.
 
-### Rolling dice
+To see the rules for Pyre, check out the [Wiki](/Wiki), or check out [Creating a Character](/Wiki/Characters/Creation.md) to get started!
 
-If you roll a natural 20, you usually automatically succeed, or critically succeed.
+# License
 
-If you roll a natural 1, you usually fail, or critically fail.
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
-In either case, the amount you succeed or fail by is still calculated using the 20 or 1 as the d20 result, to a minimum of 1.
+THE PYRE TABLETOP ROLE PLAYING GAME IS AN ORIGINAL CREATION
 
-For example:
-- a natural 20 + 7 against a 15 succeeds by 12
-- a natural 20 + 7 = 27 against a 29 would normally fail by 2, but succeeds by 1 instead
+THE PYRE TABLETOP ROLE PLAYING GAME IS NOT LICENSED UNDER THE OGL
+
+THE PYRE TABLETOP ROLE PLAYING GAME DOES NOT USE OR MAKE REFERENCE TO ANY CONTENT LICENSED UNDER THE OGL
